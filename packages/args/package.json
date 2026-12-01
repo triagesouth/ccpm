@@ -1,0 +1,7 @@
+{
+  "description": "argument parsing for programs: flags, options and positional args",
+  "versions": {
+    "1.0.0": { "files": ["init.lua"] },
+    "1.1.0": { "files": ["init.lua"] }
+  }
+}

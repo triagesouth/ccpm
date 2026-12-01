@@ -1,0 +1,6 @@
+{
+  "description": "logging to the screen and to /logs with levels and file rotation",
+  "versions": {
+    "1.0.0": { "files": ["init.lua"] }
+  }
+}

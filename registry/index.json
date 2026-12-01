@@ -1,0 +1,65 @@
+{
+  "packages": {
+    "args": {
+      "description": "argument parsing for programs: flags, options and positional args",
+      "versions": {
+        "1.0.0": {
+          "files": [
+            {
+              "adler32": "5d4aa422",
+              "path": "init.lua",
+              "size": 1378,
+              "url": "https://raw.githubusercontent.com/triagesouth/ccpm/main/packages/args/1.0.0/init.lua"
+            }
+          ]
+        },
+        "1.1.0": {
+          "files": [
+            {
+              "adler32": "625f020b",
+              "path": "init.lua",
+              "size": 2519,
+              "url": "https://raw.githubusercontent.com/triagesouth/ccpm/main/packages/args/1.1.0/init.lua"
+            }
+          ]
+        }
+      }
+    },
+    "chestview": {
+      "description": "shows what's in a chest next to the computer, with search",
+      "versions": {
+        "1.0.0": {
+          "bin": {
+            "chestview": "chestview.lua"
+          },
+          "deps": {
+            "args": "^1.0"
+          },
+          "files": [
+            {
+              "adler32": "f915d8ce",
+              "path": "chestview.lua",
+              "size": 2276,
+              "url": "https://raw.githubusercontent.com/triagesouth/ccpm/main/packages/chestview/1.0.0/chestview.lua"
+            }
+          ]
+        }
+      }
+    },
+    "log": {
+      "description": "logging to the screen and to /logs with levels and file rotation",
+      "versions": {
+        "1.0.0": {
+          "files": [
+            {
+              "adler32": "3b1e8921",
+              "path": "init.lua",
+              "size": 2060,
+              "url": "https://raw.githubusercontent.com/triagesouth/ccpm/main/packages/log/1.0.0/init.lua"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

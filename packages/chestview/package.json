@@ -1,0 +1,6 @@
+{
+  "description": "shows what's in a chest next to the computer, with search",
+  "versions": {
+    "1.0.0": { "files": ["chestview.lua"], "deps": { "args": "^1.0" }, "bin": { "chestview": "chestview.lua" } }
+  }
+}
