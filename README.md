@@ -2,16 +2,7 @@
 
 A package manager for [ComputerCraft](https://tweaked.cc) computers in Minecraft. Install programs and libraries with one command, with versions and dependencies handled for you.
 
-```
-> ccpm update
-package list updated, 3 packages
-> ccpm install chestview
-  args 1.1.0  (needed by another package)
-  chestview 1.0.0
-install? [y/N] y
-done
-> chestview --search iron
-```
+![ccpm installing a package](docs/screenshot.png)
 
 ## Install
 
